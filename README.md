@@ -103,10 +103,12 @@ Cloud Hub Academy.
 I enjoy helping others build their careers in Cloud Computing
 and sharing practical technical knowledge.
 
-- Azure Solutions Architect Expert Instructor – DEPI
-- Azure Cloud Security Instructor – WE Innovate Bootcamp
-- Huawei Cloud Security Training
-- AWS Academy Teaching Assistant
+I've contributed as a Cloud and Cybersecurity Instructor
+across several educational initiatives and training programs, including:
+- **Digital Egypt Pioneers Initiative (DEPI)**.
+- **National Telecommunication Institute (NTI)**.
+- **Information Technology Industry Development Agency (ITIDA)**.
+- **WE Innovate Cybersecurity Bootcamp**.
 
 ## 📚 Content & Learning
 
