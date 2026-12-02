@@ -77,26 +77,23 @@ Cloud Hub Academy.
 - VPN & Hybrid Connectivity
 - Private Endpoints
 
+
 ## 🏆 Professional Certifications
 
-**Microsoft**
-- Azure AI Apps and Agents Developer Associate (AI-103)
-- Microsoft Azure AI Fundamentals (AI-901)
-- Azure Solutions Architect Expert (AZ-305)
-- Azure Administrator Associate (AZ-104)
+I continuously invest in professional development across Cloud Computing, Artificial Intelligence, Infrastructure, and Security.
 
-**Amazon Web Services**
-- AWS Certified Solutions Architect – Associate (SAA-C03)
-- AWS Cloud Practitioner
+My certifications include credentials from:
 
-**Huawei**
-- HCIP Solutions Architect
-- HCCDA – Tech Essentials
-- HCIA – Cloud Service
+- Microsoft Azure & AI
+- Amazon Web Services (AWS)
+- Nutanix
+- Huawei Cloud
 
-**Nutanix**
-- Nutanix Certified Professional – Multicloud Infrastructure 6
-- Nutanix Certified Associate 6.5
+### 📜 Explore My Credentials
+
+[![Certifications Portfolio](https://img.shields.io/badge/View-Professional_Certifications-0078D4?style=for-the-badge&logo=github)](https://github.com/khaledmohsenqandil/professional-certifications)
+
+➡️ [Explore My Professional Certifications Repository](https://github.com/khaledmohsenqandil/professional-certifications)
 
 ## 🎓 Teaching & Knowledge Sharing
 
